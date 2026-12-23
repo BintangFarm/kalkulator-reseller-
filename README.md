@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Reseller Profit Calculator
 
-## Getting Started
+Aplikasi kalkulator keuangan untuk reseller, dropshipper, dan seller marketplace Indonesia (Shopee & Tokopedia / TikTok Shop).
 
-First, run the development server:
+## Fitur Utama
+
+1. **Kalkulator Shopee**: Cari Harga Jual, Cari ROAS, ROAS Impas, ROAS Target, Anggaran Iklan Maksimal, Laba Setelah Iklan, Margin Bersih.
+2. **Kalkulator Tokopedia / TikTok Shop**: Cari Harga Jual, Hitung ROI (ROI Iklan & ROI Bisnis), Komisi Platform & Dinamis dengan batas maksimal, Anggaran Iklan Maksimal, Laba Setelah Iklan.
+3. **Manajemen Produk (SKU)**: Simpan, edit, hapus produk, riwayat kalkulasi, dan ekspor CSV/PDF (via LocalStorage).
+4. **Dashboard & Simulasi Bulanan**: Simulasi 7, 30, dan 90 hari dengan skenario penurunan/kenaikan penjualan ±20%.
+
+## Teknologi
+
+- **Framework**: Next.js App Router (TypeScript)
+- **Styling**: Tailwind CSS + komponen UI modular
+- **Icon**: Lucide React
+- **Perhitungan Presisi**: Decimal.js
+- **Form & Validasi**: React Hook Form + Zod
+- **Grafik**: Recharts
+- **Testing**: Vitest (Unit Test)
+
+## Cara Instalasi & Menjalankan
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka `http://localhost:3000` di browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Perintah Penting
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `npm run dev` — Menjalankan server development
+- `npm run build` — Build aplikasi untuk produksi
+- `npm run test` — Menjalankan seluruh unit test dengan Vitest
+- `npm run lint` — Menjalankan ESLint
 
-## Learn More
+## Lokasi File Penting
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `src/lib/calculations/` — Seluruh rumus keuangan (tanpa ketergantungan React)
+- `src/config/marketplace/` — Konfigurasi tarif Shopee & Tokopedia
+- `src/features/calculator/` — UI kalkulator Shopee & Tokopedia
+- `docs/HOW-TO-EDIT.md` — Panduan cepat lokasi file yang perlu diedit
