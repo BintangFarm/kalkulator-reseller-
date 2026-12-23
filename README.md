@@ -1,43 +1,45 @@
 # Reseller Profit Calculator
 
-Aplikasi kalkulator keuangan untuk reseller, dropshipper, dan seller marketplace Indonesia (Shopee & Tokopedia / TikTok Shop).
+A financial calculator designed for resellers, dropshippers, and marketplace sellers in Indonesia (Shopee & Tokopedia / TikTok Shop).
 
-## Fitur Utama
+## Key Features
 
-1. **Kalkulator Shopee**: Cari Harga Jual, Cari ROAS, ROAS Impas, ROAS Target, Anggaran Iklan Maksimal, Laba Setelah Iklan, Margin Bersih.
-2. **Kalkulator Tokopedia / TikTok Shop**: Cari Harga Jual, Hitung ROI (ROI Iklan & ROI Bisnis), Komisi Platform & Dinamis dengan batas maksimal, Anggaran Iklan Maksimal, Laba Setelah Iklan.
-3. **Manajemen Produk (SKU)**: Simpan, edit, hapus produk, riwayat kalkulasi, dan ekspor CSV/PDF (via LocalStorage).
-4. **Dashboard & Simulasi Bulanan**: Simulasi 7, 30, dan 90 hari dengan skenario penurunan/kenaikan penjualan ±20%.
+1. **Shopee Calculator**: Selling Price Calculator, ROAS Calculator, Break-Even ROAS, Target ROAS, Maximum Advertising Budget, Profit After Ads, and Net Profit Margin.
+2. **Tokopedia / TikTok Shop Calculator**: Selling Price Calculator, ROI Calculation (Ad ROI & Business ROI), Platform Commission & Dynamic Commission with maximum fee caps, Maximum Advertising Budget, and Profit After Ads.
+3. **Product Management (SKU)**: Save, edit, and delete products, view calculation history, and export data to CSV/PDF (using LocalStorage).
+4. **Dashboard & Monthly Simulation**: 7-day, 30-day, and 90-day simulations with sales growth and decline scenarios of ±20%.
 
-## Teknologi
+## Technology Stack
 
 - **Framework**: Next.js App Router (TypeScript)
-- **Styling**: Tailwind CSS + komponen UI modular
-- **Icon**: Lucide React
-- **Perhitungan Presisi**: Decimal.js
-- **Form & Validasi**: React Hook Form + Zod
-- **Grafik**: Recharts
-- **Testing**: Vitest (Unit Test)
+- **Styling**: Tailwind CSS + Modular UI Components
+- **Icons**: Lucide React
+- **Precision Calculations**: Decimal.js
+- **Forms & Validation**: React Hook Form + Zod
+- **Charts**: Recharts
+- **Testing**: Vitest (Unit Testing)
 
-## Cara Instalasi & Menjalankan
+## Installation & Setup
 
 ```bash
 npm install
 npm run dev
 ```
 
-Buka `http://localhost:3000` di browser.
+Open your browser and navigate to:
 
-## Perintah Penting
+`http://localhost:3000`
 
-- `npm run dev` — Menjalankan server development
-- `npm run build` — Build aplikasi untuk produksi
-- `npm run test` — Menjalankan seluruh unit test dengan Vitest
-- `npm run lint` — Menjalankan ESLint
+## Available Scripts
 
-## Lokasi File Penting
+- `npm run dev` — Start the development server.
+- `npm run build` — Build the application for production.
+- `npm run test` — Run the complete unit test suite using Vitest.
+- `npm run lint` — Run ESLint to check code quality.
 
-- `src/lib/calculations/` — Seluruh rumus keuangan (tanpa ketergantungan React)
-- `src/config/marketplace/` — Konfigurasi tarif Shopee & Tokopedia
-- `src/features/calculator/` — UI kalkulator Shopee & Tokopedia
-- `docs/HOW-TO-EDIT.md` — Panduan cepat lokasi file yang perlu diedit
+## Project Structure & Important Directories
+
+- `src/lib/calculations/` — Contains all financial calculation formulas, independent of React components.
+- `src/config/marketplace/` — Marketplace fee and commission configurations for Shopee and Tokopedia.
+- `src/features/calculator/` — UI components and features for Shopee and Tokopedia calculators.
+- `docs/HOW-TO-EDIT.md` — Quick guide explaining where to find and edit important project files.
